@@ -1,0 +1,306 @@
+customer_id,region,state,segment
+C0016,Midwest,IL,Small Business
+C0075,West,CA,Consumer
+C0153,South,GA,Consumer
+C0172,Northeast,PA,Small Business
+C0103,Midwest,MI,
+C0037,Northeast,MA,Consumer
+C0112,Northeast,MA,Consumer
+C0083,Northeast,MA,Small Business
+C0085,South,TX,Consumer
+C0298,West,CA,Consumer
+C0221,South,GA,Corporate
+C0116,South,GA,Consumer
+C0165,Northeast,MA,
+C0055,South,GA,Consumer
+C0261,West,WA,Consumer
+C0114,West,WA,Consumer
+C0166,West,CA,Corporate
+C0086,South,TX,Consumer
+C0277,West,CO,Corporate
+C0271,Midwest,MO,Small Business
+C0267,West,CO,Consumer
+C0257,Midwest,MO,Consumer
+C0219,South,GA,
+C0191,Northeast,MA,Small Business
+C0171,Northeast,PA,Small Business
+C0049,West,AZ,Consumer
+C0169,Midwest,MO,Consumer
+C0068,South,TX,Corporate
+C0176,West,WA,Small Business
+C0227,West,CO,Consumer
+C0031,South,TX,Consumer
+C0145,Northeast,NY,
+C0108,West,CO,Consumer
+C0203,Northeast,NJ,Small Business
+C0127,South,GA,Consumer
+C0093,South,FL,Consumer
+C0254,Midwest,MI,Consumer
+C0008,West,CO,Consumer
+C0249,Northeast,PA,Consumer
+C0140,South,NC,Consumer
+C0251,Midwest,MO,Small Business
+C0209,Midwest,MI,Consumer
+C0173,Northeast,NY,Small Business
+C0021,West,WA,Consumer
+C0258,South,FL,Consumer
+C0023,South,FL,Small Business
+C0107,West,WA,Corporate
+C0217,South,GA,Small Business
+C0067,South,TX,Small Business
+C0288,South,NC,Consumer
+C0174,South,GA,Consumer
+C0206,Midwest,MO,Consumer
+C0243,South,NC,Small Business
+C0184,West,CA,Small Business
+C0262,South,NC,Consumer
+C0149,Northeast,MA,Small Business
+C0152,Northeast,MA,Consumer
+C0078,South,FL,Consumer
+C0004,South,TX,Consumer
+C0115,West,CO,Consumer
+C0036,Midwest,MI,Consumer
+C0284,Northeast,PA,Consumer
+C0088,South,FL,Consumer
+C0234,Northeast,NJ,Consumer
+C0090,Midwest,IL,Small Business
+C0002,West,WA,Consumer
+C0022,Midwest,OH,Small Business
+C0150,Northeast,NJ,
+C0294,West,CO,Corporate
+C0269,Northeast,PA,Corporate
+C0180,South,FL,Corporate
+C0079,South,FL,Consumer
+C0009,West,WA,Corporate
+C0178,South,FL,Consumer
+C0194,South,GA,
+C0253,South,NC,Consumer
+C0071,South,FL,Consumer
+C0066,South,NC,Small Business
+C0205,West,AZ,Small Business
+C0089,West,CO,Small Business
+C0154,Midwest,MI,Small Business
+C0143,South,TX,Small Business
+C0161,Midwest,MI,Small Business
+C0050,Midwest,MO,Small Business
+C0123,West,AZ,Consumer
+C0175,South,TX,Small Business
+C0094,West,AZ,Consumer
+C0099,Northeast,NJ,Consumer
+C0038,Midwest,OH,Consumer
+C0270,Midwest,IL,Consumer
+C0124,Northeast,NY,Consumer
+C0141,West,CO,Consumer
+C0110,West,AZ,Consumer
+C0208,Midwest,MI,Small Business
+C0054,South,FL,Consumer
+C0017,South,NC,Consumer
+C0192,Midwest,MO,Consumer
+C0027,Northeast,MA,Consumer
+C0202,West,CO,
+C0276,Northeast,NJ,Consumer
+C0092,West,AZ,Consumer
+C0245,South,GA,Consumer
+C0052,South,GA,Consumer
+C0295,West,WA,Consumer
+C0144,West,WA,Small Business
+C0057,West,WA,Small Business
+C0282,Midwest,MI,Consumer
+C0211,West,WA,Consumer
+C0122,South,NC,Small Business
+C0212,Northeast,PA,Small Business
+C0146,South,NC,Consumer
+C0039,South,GA,Small Business
+C0163,Midwest,MO,Consumer
+C0199,Midwest,IL,Consumer
+C0239,West,CA,Consumer
+C0133,Northeast,PA,Consumer
+C0162,Northeast,MA,Consumer
+C0160,South,NC,Consumer
+C0076,South,GA,Consumer
+C0111,South,NC,Small Business
+C0058,Northeast,MA,Small Business
+C0242,Midwest,MO,Consumer
+C0149,Northeast,MA,Small Business
+C0266,Northeast,NJ,Consumer
+C0100,South,TX,Corporate
+C0056,West,AZ,Small Business
+C0028,West,AZ,Small Business
+C0226,South,NC,Consumer
+C0236,Northeast,NY,Small Business
+C0208,Midwest,MI,Small Business
+C0278,West,AZ,Small Business
+C0007,Midwest,IL,Small Business
+C0096,South,TX,Consumer
+C0158,Northeast,NJ,Consumer
+C0167,South,TX,Consumer
+C0098,West,AZ,Consumer
+C0106,Northeast,MA,Corporate
+C0030,West,CO,Consumer
+C0259,West,AZ,Consumer
+C0181,South,TX,Corporate
+C0274,West,WA,Consumer
+C0053,West,WA,Consumer
+C0010,Midwest,IL,Consumer
+C0033,Northeast,NJ,Consumer
+C0128,Northeast,PA,Consumer
+C0193,Midwest,MI,Small Business
+C0281,Northeast,MA,Consumer
+C0250,Midwest,IL,Small Business
+C0170,Northeast,PA,Consumer
+C0065,West,AZ,Consumer
+C0157,South,NC,Consumer
+C0148,Northeast,NJ,Small Business
+C0091,Midwest,IL,Corporate
+C0247,Northeast,PA,Consumer
+C0120,Northeast,PA,Small Business
+C0135,West,CA,Consumer
+C0104,South,GA,Consumer
+C0139,West,CO,Consumer
+C0231,West,WA,Consumer
+C0102,West,CO,
+C0126,Midwest,MI,Small Business
+C0136,Midwest,IL,Small Business
+C0268,West,CA,
+C0260,Northeast,NY,Consumer
+C0001,South,TX,Small Business
+C0189,Northeast,NY,Consumer
+C0097,Midwest,IL,Consumer
+C0220,Northeast,PA,Consumer
+C0292,Northeast,MA,Consumer
+C0182,Northeast,NJ,Corporate
+C0164,Northeast,PA,Small Business
+C0042,Northeast,NY,Consumer
+C0064,West,CO,Consumer
+C0029,Northeast,NJ,Consumer
+C0045,Northeast,NY,Corporate
+C0117,Northeast,PA,Corporate
+C0215,Midwest,IL,Small Business
+C0216,West,AZ,Consumer
+C0255,Northeast,NY,Small Business
+C0240,Midwest,MI,Consumer
+C0225,Midwest,IL,Corporate
+C0156,Northeast,MA,Small Business
+C0062,South,TX,Consumer
+C0300,Northeast,PA,Consumer
+C0204,South,GA,Consumer
+C0230,South,TX,
+C0128,Northeast,PA,Consumer
+C0228,Northeast,PA,Small Business
+C0035,South,TX,Small Business
+C0273,Northeast,NJ,Corporate
+C0015,South,TX,Small Business
+C0130,Northeast,MA,Consumer
+C0263,South,NC,Corporate
+C0006,Northeast,MA,Consumer
+C0132,South,GA,Consumer
+C0070,Northeast,MA,
+C0197,Midwest,OH,Consumer
+C0044,West,CA,Consumer
+C0084,Midwest,MO,Consumer
+C0003,South,TX,Consumer
+C0063,Midwest,IL,Consumer
+C0291,Northeast,MA,Consumer
+C0213,Midwest,IL,Small Business
+C0040,West,WA,Consumer
+C0214,Midwest,OH,Consumer
+C0186,South,GA,Consumer
+C0095,Midwest,MO,Consumer
+C0119,Midwest,IL,Consumer
+C0142,West,WA,Small Business
+C0119,Midwest,IL,Consumer
+C0297,South,NC,Corporate
+C0032,West,CO,Consumer
+C0137,West,AZ,Consumer
+C0233,South,FL,Consumer
+C0237,Midwest,OH,Consumer
+C0210,South,FL,Consumer
+C0069,West,WA,Consumer
+C0264,West,CO,Corporate
+C0198,Midwest,MI,Consumer
+C0279,Northeast,NY,Consumer
+C0020,South,FL,Consumer
+C0183,West,CA,Consumer
+C0155,South,FL,Consumer
+C0051,Northeast,NY,Consumer
+C0207,Midwest,MO,
+C0005,West,CA,Consumer
+C0061,Northeast,NY,Small Business
+C0248,Northeast,NJ,Corporate
+C0109,Midwest,MO,Small Business
+C0121,Midwest,MO,Consumer
+C0141,West,CO,Consumer
+C0074,Northeast,MA,Consumer
+C0287,South,NC,Corporate
+C0190,Midwest,MO,Small Business
+C0222,Northeast,NY,Small Business
+C0244,Midwest,IL,Consumer
+C0238,West,WA,Corporate
+C0201,Northeast,NJ,Consumer
+C0168,West,CO,Consumer
+C0147,Northeast,PA,Corporate
+C0014,Midwest,MI,Consumer
+C0159,Northeast,NJ,Corporate
+C0024,Midwest,MO,Consumer
+C0256,Northeast,NJ,Consumer
+C0060,Northeast,PA,Consumer
+C0018,Midwest,OH,Consumer
+C0280,Northeast,NY,
+C0043,Midwest,MI,
+C0080,West,CA,Consumer
+C0105,West,CA,Consumer
+C0059,Northeast,MA,Consumer
+C0275,West,CO,Consumer
+C0235,West,AZ,Small Business
+C0223,Northeast,NJ,
+C0072,Northeast,PA,Corporate
+C0286,West,AZ,Corporate
+C0073,Northeast,PA,Consumer
+C0151,West,AZ,Small Business
+C0077,Northeast,MA,Consumer
+C0299,Midwest,MI,Consumer
+C0285,Northeast,NY,Consumer
+C0041,West,CA,Consumer
+C0129,Midwest,OH,Consumer
+C0026,Northeast,NJ,Small Business
+C0048,Northeast,MA,Corporate
+C0082,West,AZ,Consumer
+C0047,West,AZ,Consumer
+C0283,Northeast,NY,Small Business
+C0025,West,AZ,Consumer
+C0187,Midwest,IL,Consumer
+C0296,Midwest,MO,Consumer
+C0019,West,AZ,Small Business
+C0101,West,CA,Small Business
+C0272,Northeast,NJ,Consumer
+C0265,Midwest,MI,Consumer
+C0113,Northeast,PA,Consumer
+C0087,Midwest,OH,Corporate
+C0081,Northeast,PA,Corporate
+C0246,West,CO,Consumer
+C0134,Northeast,MA,Consumer
+C0188,Midwest,IL,Small Business
+C0138,West,WA,Consumer
+C0118,South,GA,Consumer
+C0179,Midwest,MI,Consumer
+C0131,Midwest,MO,Consumer
+C0290,South,GA,Consumer
+C0046,West,WA,Small Business
+C0218,West,CO,Consumer
+C0229,Northeast,PA,Consumer
+C0224,South,FL,Consumer
+C0252,Midwest,MO,Small Business
+C0011,South,GA,Small Business
+C0196,Northeast,PA,Consumer
+C0185,Midwest,IL,Small Business
+C0177,West,WA,Consumer
+C0293,South,NC,Consumer
+C0200,West,CA,Consumer
+C0012,Midwest,IL,Small Business
+C0232,South,FL,Consumer
+C0034,Northeast,PA,Corporate
+C0125,West,AZ,Consumer
+C0289,Midwest,IL,Consumer
+C0013,South,NC,Consumer
+C0241,Northeast,PA,Small Business
+C0195,West,CO,Consumer

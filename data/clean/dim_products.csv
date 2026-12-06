@@ -1,0 +1,51 @@
+product_id,product_name,category,list_price,standard_cost
+P002,Keyboard,Electronics,302.33,148.95
+P012,Pens,Office Supplies,16.26,8.55
+P004,Webcam,Electronics,121.16,88.41
+P010,SSD,Electronics,318.45,242.12
+P013,Binder,Office Supplies,18.04,13.57
+P047,Foam Roller,Sports,127.8,85.12
+P029,Towels,Home & Kitchen,104.69,75.35
+P025,Toaster,Home & Kitchen,145.43,82.61
+P007,USB Hub,Electronics,306.15,233.08
+P043,Resistance Bands,Sports,14.4,12.22
+P016,Paper,Office Supplies,39.14,18.23
+P034,Side Table,Furniture,384.55,213.37
+P038,TV Stand,Furniture,473.86,275.41
+P027,Storage Bin,Home & Kitchen,75.57,36.28
+P018,Markers,Office Supplies,24.43,12.28
+P036,Stool,Furniture,210.88,151.82
+P050,Exercise Ball,Sports,151.4,105.41
+P035,Cabinet,Furniture,215.27,151.86
+P039,Coffee Table,Furniture,320.64,227.35
+P020,Scissors,Office Supplies,27.27,14.46
+P009,Router,Electronics,267.18,209.24
+P028,Cutlery,Home & Kitchen,115.58,62.44
+P019,Desk Mat,Office Supplies,54.94,31.9
+P023,Cookware,Home & Kitchen,48.15,24.84
+P026,Lamp,Home & Kitchen,131.86,101.76
+P037,Bench,Furniture,256.88,179.26
+P044,Water Bottle,Sports,27.97,15.21
+P033,Bookshelf,Furniture,96.85,57.86
+P041,Yoga Mat,Sports,128.59,91.26
+P040,Filing Cabinet,Furniture,332.29,211.24
+P021,Blender,Home & Kitchen,120.11,96.16
+P046,Gym Bag,Sports,71.81,59.58
+P045,Jump Rope,Sports,100.46,60.82
+P024,Mugs,Home & Kitchen,137.97,114.19
+P022,Kettle,Home & Kitchen,61.22,39.84
+P042,Dumbbells,Sports,28.07,13.14
+P006,Speaker,Electronics,153.64,69.64
+P008,Charger,Electronics,341.42,278.0
+P032,Chair,Furniture,221.5,123.11
+P048,Basketball,Sports,109.02,80.74
+P030,Scale,Home & Kitchen,65.64,51.74
+P015,Folders,Office Supplies,11.66,5.7
+P049,Tennis Racket,Sports,160.29,114.12
+P031,Desk,Furniture,296.36,144.07
+P003,Monitor,Electronics,148.94,88.41
+P011,Notebook,Office Supplies,16.89,13.02
+P005,Headphones,Electronics,32.13,25.13
+P001,Mouse,Electronics,123.19,104.68
+P014,Stapler,Office Supplies,46.98,33.94
+P017,Planner,Office Supplies,48.16,22.31
